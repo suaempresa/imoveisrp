@@ -1,0 +1,23 @@
+IMOVEIS RP - ARQUIVOS PARA GITHUB PAGES
+
+Estrutura:
+- index.html: página inicial com os dois imóveis
+- comercial/index.html: landing page da casa comercial na Vila Redentora
+- terreno/index.html: landing page do terreno no Condomínio Eplenum
+- assets/: fotografias e arquivos compartilhados
+
+PUBLICAÇÃO
+1. Envie todo o conteúdo desta pasta para a raiz do repositório GitHub.
+2. No GitHub, abra Settings > Pages.
+3. Em Build and deployment, escolha Deploy from a branch.
+4. Selecione a branch main e a pasta /(root), depois salve.
+5. Aguarde a publicação. As páginas ficarão disponíveis nos caminhos /comercial/ e /terreno/ do domínio configurado.
+
+GOOGLE ADS / ANALYTICS
+Os botões de WhatsApp disparam o evento whatsapp_click no dataLayer e, se gtag estiver instalado, também como evento gtag. Antes de anunciar, inserir o Google tag/GA4 e o ID de conversão do Google Ads no head das duas páginas. Não há IDs de medição configurados porque não foram fornecidos.
+
+OBSERVAÇÕES
+- O imóvel comercial foi anunciado por R$ 6.500/mês. A página informa que condições de reforma, carência ou desconto são negociáveis.
+- O terreno está anunciado por R$ 350.000, com propostas a estudar. Não foram incluídos os valores e condições do saldo com a incorporadora, conforme orientação.
+- As imagens ilustrativas do Eplenum estão identificadas no texto da página como imagens de acompanhamento/ilustrativas. Confirmar o estágio atual das áreas de lazer antes de publicar anúncios com afirmações de disponibilidade.
+- A fachada do imóvel comercial não foi usada na galeria, pois a foto recebida contém placa de imobiliária e veículos. As fotos internas foram priorizadas.
